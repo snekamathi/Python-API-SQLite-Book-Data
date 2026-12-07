@@ -27,10 +27,10 @@ The application fetches book details in JSON format, extracts the required infor
 ```text
 Python-API-SQLite-Book-Data/
 │
-├── books.py
+├── README.md
 ├── books.db
-├── requirements.txt
-└── README.md
+├── data_retrieve.py
+└── requirements.txt
 ```
 
 ## Installation
